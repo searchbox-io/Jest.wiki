@@ -15,3 +15,11 @@ clientConfig.getClientFeatures().put(ClientConstants.DISCOVERY_FREQUENCY_TIMEUNI
 * Sorting support added to Search API [pull/5](https://github.com/searchbox-io/Jest/pull/5). Thanks to [raymanrt](https://github.com/raymanrt)
 * Index Exits API is implemented. Thanks to [hlassiege](https://github.com/hlassiege)
 * While fetching search results as POJOS, if result of search request "_source" does not contains @JestId field, this marked field's value will be "_id". [Issue/7](https://github.com/searchbox-io/Jest/issues/7)
+* List of POJOS can be indexed via bulk api.
+```java
+Bulk bulk = new Bulk("twitter", "tweet");
+Article article1 = new Article("tweet1");
+Article article2 = new Article("tweet1");
+bulk.addIndexList(Arrays.asList(article1, article2););
+client.execute(bulk);
+```
