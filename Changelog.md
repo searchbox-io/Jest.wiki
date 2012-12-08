@@ -10,7 +10,7 @@ due to make ElasticSearch dependency optional.
 ```java
 clientConfig.getClientFeatures().put(ClientConstants.DISCOVERY_ENABLED, true);      //boolean
 clientConfig.getClientFeatures().put(ClientConstants.DISCOVERY_FREQUENCY, 1l);      //long
-clientConfig.getClientFeatures().put(ClientConstants.DISCOVERY_FREQUENCY_TIMEUNIT, TimeUnit.MINUTES); ```
+clientConfig.getClientFeatures().put(ClientConstants.DISCOVERY_FREQUENCY_TIMEUNIT, TimeUnit.MINUTES);
 ```
 * Sorting support added to Search API [pull/5](https://github.com/searchbox-io/Jest/pull/5). Thanks to [raymanrt](https://github.com/raymanrt)
 * Index Exits API is implemented. Thanks to [hlassiege](https://github.com/hlassiege)
