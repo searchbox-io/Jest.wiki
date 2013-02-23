@@ -23,7 +23,9 @@ Article article2 = new Article("tweet1");
 bulk.addIndexList(Arrays.asList(article1, article2););
 client.execute(bulk);
 ```
+
 ## v0.0.3 (23/02/2013)
+
 * Fixed a thread safe issue while working in multi threaded mode.
 * Added support for http request headers to actions. Thanks to [peterhawkins](https://github.com/peterhawkins)
 * Fixed "Search ignores addParameter() method".
