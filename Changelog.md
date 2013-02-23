@@ -23,3 +23,33 @@ Article article2 = new Article("tweet1");
 bulk.addIndexList(Arrays.asList(article1, article2););
 client.execute(bulk);
 ```
+## v0.0.3 (23/02/2013)
+* Fixed a thread safe issue while working in multi threaded mode.
+* Added support for http request headers to actions. Thanks to [peterhawkins](https://github.com/peterhawkins)
+* Fixed "Search ignores addParameter() method".
+* New client configuration parameters added which can be use if client constructed in multi threaded mode.
+```java
+ClientConstants.MAX_TOTAL_CONNECTION // Max total http connection 
+ClientConstants.DEFAULT_MAX_TOTAL_CONNECTION_PER_ROUTE // Max total connection for each route (url)
+ClientConstants.MAX_TOTAL_CONNECTION_PER_ROUTE // Configuration for each individual route
+```
+* Fixed an issue causes request fail for Sort if an empty list is provided.
+* Added support for all types of facet query results.
+For instance;
+```java
+Search search = new Search(query);
+search.addIndex("terms_facet");
+search.addType("document");
+JestResult result = client.execute(search);
+List<TermsFacet> termsFacets = result.getFacets(TermsFacet.class);
+```
+Please see facet integration tests.
+* GetTemplate and PutTemplate action implemented. Thanks to [asierdelpozo](https://github.com/asierdelpozo)
+* PutMapping and GetMapping implemented as draft.
+* Client configuration simplified.Map of serverProperties and clientProperties merged as properties.
+```java
+clientConfig.getProperties().put(ClientConstants.SERVER_LIST, servers);
+```
+
+
+
