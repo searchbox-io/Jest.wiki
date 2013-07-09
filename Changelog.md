@@ -53,5 +53,23 @@ Please see facet integration tests.
 clientConfig.getProperties().put(ClientConstants.SERVER_LIST, servers);
 ```
 
+## v0.0.4 (09/07/2013)
+
+* Indices Status action implemented
+* JestResult refactored [FilippoR](https://github.com/filippor)
+* Discovery API refactored [tootedom](https://github.com/tootedom)
+* Mapping actions refactored
+* Flush action implemented
+* Open/Close actions implemented
+* Aliases implemented
+* Indices Stats action implemented
+* Fixed a bug JVM hangs - David Connard
+* Responses with no entities handled properly - David Connard
+* Cluster health action implemented [nigelzor](https://github.com/nigelzor)
+* Update ES to v0.90.2 [markwoon](https://github.com/markwoon)
+* Complete rewrite of Bulk actions
+
+Special thanks to [kramer](https://github.com/kramer) for his great contribution.
+
 
 
