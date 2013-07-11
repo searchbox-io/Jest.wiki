@@ -1,0 +1,4 @@
+Welcome to the Jest wiki!
+
+* See the [[Changelog|Changelog]]
+* Check out [[Who uses Jest|Who uses Jest]]
