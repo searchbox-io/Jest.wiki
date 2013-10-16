@@ -1,3 +1,19 @@
+## v0.0.5 (16/10/2013)
+
+* Implemented new actions:
+ * Clear Cache
+ * Analyze
+ * Nodes Stats
+ * Nodes Hot Threads
+ * Cluster State
+* Bug fixes:
+ * No httpclient value fails the NodeChecker task - [(#53)](https://github.com/searchbox-io/Jest/issues/53)
+ * Bulk action removes all whitespaces from content of inner index actions - [(#60)](https://github.com/searchbox-io/Jest/issues/60)
+ * Jest should url encode docids - [(#59)](https://github.com/searchbox-io/Jest/issues/59)
+* Centralized GSON instance configuration
+* Updated elasticsearch version to 0.90.5 - [markwoon](https://github.com/markwoon)
+* Updated commons-lang version to 3.1 - [markwoon](https://github.com/markwoon)
+
 ## v0.0.4 (09/07/2013)
 
 * Indices Status action implemented
@@ -70,5 +86,3 @@ Article article2 = new Article("tweet1");
 bulk.addIndexList(Arrays.asList(article1, article2););
 client.execute(bulk);
 ```
-
-
