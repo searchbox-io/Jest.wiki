@@ -1,3 +1,18 @@
+## v0.0.6 (22/02/2014)
+* The last release (for now) with support for Elasticsearch version 0.90.x
+* Moved to a sub-module based structure to support jest-droid project
+* Readme changes:
+ * Added coveralls & bitdeli badges to readme
+ * Clarified use of JestId annotation in readme and added a sample test case for JestId type conversion
+* Version upgrades:
+ * Upgrade gson to 2.2.4 due to hashing bug in 2.2.3 - [joningle](https://github.com/joningle)
+ * Upgrade to HttpClient 4.3.x. - [markwoon](https://github.com/markwoon)
+* Bug fixes:
+ * Bulk operation ignored the user set defaultType
+* Improvements:
+ * Add timeout options when building ClientConfig - [MinCha](https://github.com/MinCha)
+ * Index, type & id parameters are now kept mandatory by builder constructor for Explain and MoreLikeThis actions.
+
 ## v0.0.5 (16/10/2013)
 
 * Implemented new actions:
