@@ -8,7 +8,7 @@
  * Upgrade gson to 2.2.4 due to hashing bug in 2.2.3 - [joningle](https://github.com/joningle)
  * Upgrade to HttpClient 4.3.x. - [markwoon](https://github.com/markwoon)
 * Bug fixes:
- * Bulk operation ignored the user set defaultType
+ * Bulk operation ignored the user set defaultType [(78)](https://github.com/searchbox-io/Jest/issues/78)
 * Improvements:
  * Add timeout options when building ClientConfig - [MinCha](https://github.com/MinCha)
  * Index, type & id parameters are now kept mandatory by builder constructor for Explain and MoreLikeThis actions.
