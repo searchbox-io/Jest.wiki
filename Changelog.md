@@ -1,5 +1,15 @@
+## v0.1.0 (08/03/2014)
+* First release with Elasticsearch v1.X compatibility.
+* Improvements:
+ * Refactored HttpClient creation and added ability to provide custom configuration to HttpClient - [renholm](https://github.com/renholm)
+ * Fixed dependency converge issues [(#102)](https://github.com/searchbox-io/Jest/issues/102)
+ * Now using eleasticsearch test-jar instead of [tlrx's elasticsearch-test package](https://github.com/tlrx/elasticsearch-test)
+ * Added license file to root and informational tags to sub-module poms.
+* Bug fixes:
+ * NodeChecker elevated any exception caught while performing NodesInfo action which caused scheduled calls (and the discovery service) to stop.
+
 ## v0.0.6 (22/02/2014)
-* The last release (for now) with support for Elasticsearch version 0.90.x
+* The last release with support for Elasticsearch version 0.90.x
 * Moved to a sub-module based structure to support jest-droid project
 * Readme changes:
  * Added coveralls & bitdeli badges to readme
@@ -8,7 +18,7 @@
  * Upgrade gson to 2.2.4 due to hashing bug in 2.2.3 - [joningle](https://github.com/joningle)
  * Upgrade to HttpClient 4.3.x. - [markwoon](https://github.com/markwoon)
 * Bug fixes:
- * Bulk operation ignored the user set defaultType [(78)](https://github.com/searchbox-io/Jest/issues/78)
+ * Bulk operation ignored the user set defaultType [(#78)](https://github.com/searchbox-io/Jest/issues/78)
 * Improvements:
  * Add timeout options when building ClientConfig - [MinCha](https://github.com/MinCha)
  * Index, type & id parameters are now kept mandatory by builder constructor for Explain and MoreLikeThis actions.
