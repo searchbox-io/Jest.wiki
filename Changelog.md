@@ -22,6 +22,9 @@
 * Improvements:
  * Add timeout options when building ClientConfig - [MinCha](https://github.com/MinCha)
  * Index, type & id parameters are now kept mandatory by builder constructor for Explain and MoreLikeThis actions.
+* **Breaking changes:**
+ * Instead of `ClientConfig` you should now use `HttpClientConfig`or `DroidClientConfig` according to the actual client implementation you use.
+ * `JestClientFactory.setClientConfig(ClientConfig)` is now `JestClientFactory.setHttpClientConfig(HttpClientConfig)`
 
 ## v0.0.5 (16/10/2013)
 
