@@ -1,3 +1,33 @@
+## v0.1.1 (20/04/2014)
+* Improvements:
+ * Better isolation for some tests
+ * Readme
+ * Result creation is now done by the respective `Action` implementation instead of `AbstractJestClient` [(#106)](https://github.com/searchbox-io/Jest/issues/106)
+ * Added `CountResult` and `SearchResult` classes which are returned when the respective actions are executed (i.e.: `SearchResult result = client.execute(search);`)
+ * "Explain" data is now available through `SearchResult` [(#106)](https://github.com/searchbox-io/Jest/issues/106)
+ * System default proxy is now used by `JestClientFactory` [(#56)](https://github.com/searchbox-io/Jest/issues/56)
+* Dependency version upgrades:
+ * Elasticsearch to `1.0.2` from `1.0.0`
+ * RandomizedTesting to `2.1.1` from `2.0.15`
+ * HttpCore to `4.3.2` from `4.3.1`
+ * HttpClient to `4.3.3` from `4.3.2`
+ * Slf4j to `1.7.6` from `1.7.5`
+ * Log4j to `1.2.17` from `1.2.16`
+ * Guava to `16.0.1` from `16.0`
+ * CommonsLang to `3.3.1` from `3.1`
+* Maven plugin version upgrades:
+ * Surefire to `2.17` from `2.7.2`
+ * Compiler to `3.1` from `2.0.2`
+ * Javadoc to `2.9.1` from `2.9`
+ * Cobertura to `2.6` from `2.5.2`
+ * Coveralls to `2.2.0` from `2.0.1`
+* Bug fixes:
+ * `JestHttpClient.getAsyncClient` return type was `HttpAsyncClient` instead of `CloseableHttpAsyncClient` [(#111)](https://github.com/searchbox-io/Jest/issues/111)
+* **Breaking changes:**
+ * `Action` interface and its implementation are moved from `io.searchbox` to `io.searchbox.action` package
+ * `Action.isOperationSucceed` method is removed as it is obsolete with ES version > 1.0
+
+
 ## v0.1.0 (08/03/2014)
 * First release with Elasticsearch v1.X compatibility.
 * Improvements:
