@@ -5,12 +5,31 @@
  * Date format for the default GSON instance now matches the ES' format ([#130](https://github.com/searchbox-io/Jest/issues/130) & [#134](https://github.com/searchbox-io/Jest/pull/134)) - [puszczyk](https://github.com/puszczyk)
  * `CreateIndex` action now accepts any object as settings source ([#118](https://github.com/searchbox-io/Jest/issues/118) & [#40](https://github.com/searchbox-io/Jest/issues/40))
  * Added private default constructor for `JestResult` so that it plays nicely with mocking mechanisms when testing ([#137](https://github.com/searchbox-io/Jest/issues/137))
+ * Refactored several integration tests so that they work with ES 1.2.x
 * Implemented new actions:
  * `TypeExist` ([#122](https://github.com/searchbox-io/Jest/pull/122)) - [srapp](https://github.com/srapp)
 * Bug fixes:
  * `SearchScroll` action always used HTTP GET method which caused problems with `scroll_id`s larger than 1900 characters ([#126](https://github.com/searchbox-io/Jest/pull/126)) - [happyprg](https://github.com/happyprg)
  * In alias mappings, provided JSON sources were unnecessarily escaped ([#127](https://github.com/searchbox-io/Jest/issues/127) & [#128](https://github.com/searchbox-io/Jest/pull/128)) - [puszczyk](https://github.com/puszczyk)
  * `ignore_indices` parameter was ignored even when it is explicitly set ([#133](https://github.com/searchbox-io/Jest/pull/133)) - [eschuchmann](https://github.com/eschuchmann)
+* Dependency version upgrades:
+  
+  Component | Old Version | New Version
+  --- | --- | ---
+  Sonatype Parent POM | 7 | 9
+  Elasticsearch | 1.0.2 | 1.2.2
+  Lucene | 4.6.1 | 4.8.1
+  Randomized-testing | 2.1.1 | 2.1.6
+  Apache HttpClient | 4.3.3 | 4.3.4
+  Apache HttpAsyncClient | 4.0 | 4.0.1
+  Slf4j | 1.7.6 | 1.7.7
+  Guava | 16.0.1 | 17.0
+  Apache CommonsLang | 3.3.1 | 3.3.2
+  Maven Source Plugin | 2.2.1 | 2.3
+  Maven Exec Plugin | 1.2.1 | 1.3.1
+  LittleProxy | 1.0.0-beta7 | 1.0.0-beta8
+  Maven Surefire Plugin | 2.7.2 | 2.17
+  Maven Release Plugin | 2.3.2 | 2.5
 
 
 ## v0.1.1 (20/04/2014)
