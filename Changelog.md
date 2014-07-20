@@ -19,7 +19,7 @@
   Sonatype Parent POM | 7 | 9
   Elasticsearch | 1.0.2 | 1.2.2
   Lucene | 4.6.1 | 4.8.1
-  Randomized-testing | 2.1.1 | 2.1.6
+  Randomized-testing | 2.1.1 | 2.1.2
   Apache HttpClient | 4.3.3 | 4.3.4
   Apache HttpAsyncClient | 4.0 | 4.0.1
   Slf4j | 1.7.6 | 1.7.7
