@@ -1,5 +1,4 @@
 Welcome to the Jest wiki!
 
 * See the [[Changelog|Changelog]].
-* Check out [[Who uses Jest|Who uses Jest]] and add your name to the list!
 * Show how you use Jest in [[Usage Samples]].
