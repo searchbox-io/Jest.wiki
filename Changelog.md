@@ -1,3 +1,18 @@
+## v0.1.2 (20/07/2014)
+* Improvements:
+ * Readme
+ * Added debug level logging for each executed action ([#124](https://github.com/searchbox-io/Jest/pull/124)) - [happyprg](https://github.com/happyprg)
+ * Date format for the default GSON instance now matches the ES' format ([#130](https://github.com/searchbox-io/Jest/issues/130) & [#134](https://github.com/searchbox-io/Jest/pull/134)) - [puszczyk](https://github.com/puszczyk)
+ * `CreateIndex` action now accepts any object as settings source ([#118](https://github.com/searchbox-io/Jest/issues/118) & [#40](https://github.com/searchbox-io/Jest/issues/40))
+ * Added private default constructor for `JestResult` so that it plays nicely with mocking mechanisms when testing ([#137](https://github.com/searchbox-io/Jest/issues/137))
+* Implemented new actions:
+ * `TypeExist` ([#122](https://github.com/searchbox-io/Jest/pull/122)) - [srapp](https://github.com/srapp)
+* Bug fixes:
+ * `SearchScroll` action always used HTTP GET method which caused problems with `scroll_id`s larger than 1900 characters ([#126](https://github.com/searchbox-io/Jest/pull/126)) - [happyprg](https://github.com/happyprg)
+ * In alias mappings, provided JSON sources were unnecessarily escaped ([#127](https://github.com/searchbox-io/Jest/issues/127) & [#128](https://github.com/searchbox-io/Jest/pull/128)) - [puszczyk](https://github.com/puszczyk)
+ * `ignore_indices` parameter was ignored even when it is explicitly set ([#133](https://github.com/searchbox-io/Jest/pull/133)) - [eschuchmann](https://github.com/eschuchmann)
+
+
 ## v0.1.1 (20/04/2014)
 * Improvements:
  * Better isolation for some tests
