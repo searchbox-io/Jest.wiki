@@ -152,7 +152,7 @@ Please see facet integration tests.
 ```java
 clientConfig.getProperties().put(ClientConstants.SERVER_LIST, servers);
 ```
-## v0.0.2 (12/08/2012)
+## v0.0.2 (08/12/2012)
 
 * ElasticSearch dependency is now optional, please ensure to add it to use QueryBuilder and Settings.
 * QueryBuilder usage is changed as 
