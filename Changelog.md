@@ -9,7 +9,7 @@
 * Implemented new actions:
  * `TypeExist` ([#122](https://github.com/searchbox-io/Jest/pull/122)) - [happyprg](https://github.com/happyprg)
 * Bug fixes:
- * `SearchScroll` action always used HTTP GET method which caused problems with `scroll_id`s larger than 1900 characters ([#126](https://github.com/searchbox-io/Jest/pull/126)) - [happyprg](https://github.com/happyprg)
+ * `SearchScroll` action always used HTTP GET method which caused problems with `scroll_id`s larger than 1900 characters ([#126](https://github.com/searchbox-io/Jest/pull/126)) - [srapp](https://github.com/srapp)
  * In alias mappings, provided JSON sources were unnecessarily escaped ([#127](https://github.com/searchbox-io/Jest/issues/127) & [#128](https://github.com/searchbox-io/Jest/pull/128)) - [puszczyk](https://github.com/puszczyk)
  * `ignore_indices` parameter was ignored even when it is explicitly set ([#133](https://github.com/searchbox-io/Jest/pull/133)) - [eschuchmann](https://github.com/eschuchmann)
 * Dependency version upgrades:
