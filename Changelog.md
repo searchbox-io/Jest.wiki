@@ -7,7 +7,7 @@
  * Added private default constructor for `JestResult` so that it plays nicely with mocking mechanisms when testing ([#137](https://github.com/searchbox-io/Jest/issues/137))
  * Refactored several integration tests so that they work with ES 1.2.x
 * Implemented new actions:
- * `TypeExist` ([#122](https://github.com/searchbox-io/Jest/pull/122)) - [srapp](https://github.com/srapp)
+ * `TypeExist` ([#122](https://github.com/searchbox-io/Jest/pull/122)) - [happyprg](https://github.com/happyprg)
 * Bug fixes:
  * `SearchScroll` action always used HTTP GET method which caused problems with `scroll_id`s larger than 1900 characters ([#126](https://github.com/searchbox-io/Jest/pull/126)) - [happyprg](https://github.com/happyprg)
  * In alias mappings, provided JSON sources were unnecessarily escaped ([#127](https://github.com/searchbox-io/Jest/issues/127) & [#128](https://github.com/searchbox-io/Jest/pull/128)) - [puszczyk](https://github.com/puszczyk)
