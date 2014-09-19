@@ -1,3 +1,15 @@
+## v0.1.3 _(19/10/2014 - Planned)_
+* Improvements:
+ * Readme - [puszczyk](https://github.com/puszczyk)
+ * Stability and predictability fixes for some tests
+ * `SearchResult` now provides getters for `total` & `max_score` fields ([#140](https://github.com/searchbox-io/Jest/issues/140))
+* Bug fixes:
+ * `NullPointerException` was thrown when discovery is enabled and nodes do not have `http_address` element as part of their result  (i.e. logstash nodes) ([#139](https://github.com/searchbox-io/Jest/pull/139)) - [phospodka](https://github.com/phospodka)
+* Dependency version upgrades:
+  
+  Component | Old Version | New Version
+  --- | --- | ---
+
 ## v0.1.2 (20/07/2014)
 * Improvements:
  * Readme
