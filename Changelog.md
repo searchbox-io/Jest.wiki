@@ -12,6 +12,15 @@
   
   Component | Old Version | New Version
   --- | --- | ---
+  Elasticsearch | 1.2.2 | 1.3.2
+  Lucene | 4.8.1 | 4.9.0
+  Randomized-testing | 2.1.2 | 2.1.6
+  Apache HttpClient | 4.3.4 | 4.3.5
+  Apache HttpAsyncClient | 4.0.1 | 4.0.2
+  Guava | 17.0 | 18.0
+  GSON | 2.2.4 | 2.3
+  Maven JavaDoc Plugin | 2.9.1 | 2.10
+  Exec Maven Plugin | 1.3.1 | 1.3.2
 
 ## v0.1.2 (20/07/2014)
 * Improvements:
