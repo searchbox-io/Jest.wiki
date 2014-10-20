@@ -1,4 +1,4 @@
-## v0.1.3 _(19/10/2014 - Planned)_
+## v0.1.3 _(??/10/2014 - Planned)_
 * Improvements:
  * Readme - [puszczyk](https://github.com/puszczyk)
  * Stability and predictability fixes for some tests
