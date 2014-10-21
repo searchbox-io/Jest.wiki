@@ -13,8 +13,8 @@
   
   Component | Old Version | New Version
   --- | --- | ---
-  Elasticsearch | 1.2.2 | 1.3.2
-  Lucene | 4.8.1 | 4.9.0
+  Elasticsearch | 1.2.2 | 1.3.4
+  Lucene | 4.8.1 | 4.9.1
   Randomized-testing | 2.1.2 | 2.1.6
   Apache HttpClient | 4.3.4 | 4.3.5
   Apache HttpAsyncClient | 4.0.1 | 4.0.2
