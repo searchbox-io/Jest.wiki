@@ -6,6 +6,7 @@
  * Less chatty log configuration for test phase
 * New features
  * Idle connection reaper - opt-in ability to clean idle connections in the pool periodically ([#149](https://github.com/searchbox-io/Jest/pull/149)) - [matthewbogner](https://github.com/matthewbogner)
+ * `GetSettings` and `UpdateSettings` actions are implemented ([#155](https://github.com/searchbox-io/Jest/pull/155))
 * Bug fixes:
  * `NullPointerException` was thrown when discovery is enabled and nodes do not have `http_address` element as part of their result  (i.e. logstash nodes) ([#139](https://github.com/searchbox-io/Jest/pull/139)) - [phospodka](https://github.com/phospodka)
 * Dependency version upgrades:
