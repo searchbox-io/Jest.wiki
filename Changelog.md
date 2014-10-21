@@ -9,6 +9,7 @@
  * `GetSettings` and `UpdateSettings` actions are implemented ([#155](https://github.com/searchbox-io/Jest/pull/155))
 * Bug fixes:
  * `NullPointerException` was thrown when discovery is enabled and nodes do not have `http_address` element as part of their result  (i.e. logstash nodes) ([#139](https://github.com/searchbox-io/Jest/pull/139)) - [phospodka](https://github.com/phospodka)
+ * When an empty string was provided as the body (or source) for an `Action` it was re-interpreted by GSON which lead to unexpected behavior in some edge-cases. Such arguments are sent to Elastichsearch as-is now.
 * Dependency version upgrades:
   
   Component | Old Version | New Version
