@@ -1,10 +1,24 @@
+## Upcoming (TBD)
+* Improvements:
+ * Added contribution guidelines.
+ * **[BREAKING CHANGE]** Moved getFacets method from JestResult to SearchResult ([#160](https://github.com/searchbox-io/Jest/issues/160))
+* New features:
+ * ?
+* Bug fixes:
+ * ?
+* Dependency version upgrades:
+ 
+  Component | Old Version | New Version
+  --- | --- | ---
+  ? | ? | ?
+
 ## v0.1.3 (21/10/2014)
 * Improvements:
  * Readme - [puszczyk](https://github.com/puszczyk)
  * Stability and predictability fixes for some tests
  * `SearchResult` now provides getters for `total` & `max_score` fields ([#140](https://github.com/searchbox-io/Jest/issues/140))
  * Less chatty log configuration for test phase
-* New features
+* New features:
  * Idle connection reaper - opt-in ability to clean idle connections in the pool periodically ([#149](https://github.com/searchbox-io/Jest/pull/149)) - [matthewbogner](https://github.com/matthewbogner)
  * `GetSettings` and `UpdateSettings` actions are implemented ([#155](https://github.com/searchbox-io/Jest/pull/155))
 * Bug fixes:
