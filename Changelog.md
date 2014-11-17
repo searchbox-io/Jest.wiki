@@ -1,12 +1,19 @@
 ## Upcoming (TBD)
-* Improvements:
- * Added contribution guidelines.
- * **[BREAKING CHANGE]** Moved getFacets method from JestResult to SearchResult ([#160](https://github.com/searchbox-io/Jest/issues/160))
-* New features:
+* :sparkles: Improvements:
+ * Added contribution guidelines & code of conduct.
+ * **[BREAKING CHANGE]** :warning: Moved getFacets method from JestResult to SearchResult ([#160](https://github.com/searchbox-io/Jest/issues/160))
+ * **[BREAKING CHANGE]** :warning: Removed some of the setters from `Doc` class:
+    * `void setIndex(String index)` 
+    * `void setType(String type)` 
+    * `void setId(String id)` 
+    * `void removeAllFields()` 
+    * `boolean removeField(String field)` 
+ * **[BREAKING CHANGE]** :warning: Return type of `Doc.getFields()` has changed from `HashSet<String>` to `Collection<String>`
+* :rocket: New features:
+ * `MultiGet` action now supports `routing` and `source` fields per document through the helper class `Doc` ([#161](https://github.com/searchbox-io/Jest/issues/161))
+* :hankey: Bug fixes:
  * ?
-* Bug fixes:
- * ?
-* Dependency version upgrades:
+* :satellite: Dependency version upgrades:
  
   Component | Old Version | New Version
   --- | --- | ---
