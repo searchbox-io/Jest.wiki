@@ -12,7 +12,7 @@
 * :rocket: New features:
  * `MultiGet` action now supports `routing` and `source` fields per document through the helper class `Doc` ([#161](https://github.com/searchbox-io/Jest/issues/161))
 * :hankey: Bug fixes:
- * ?
+ * Multiple index affecting operations do not accept the `ignore_indices` parameter since ES 1.x and was replaced by `ignore_unavailable` and `allow_no_indices` parameters; this change was not reflected in Jest previously. ([#162](https://github.com/searchbox-io/Jest/pull/162)) - [whiter4bbit](https://github.com/whiter4bbit)
 * :satellite: Dependency version upgrades:
  
   Component | Old Version | New Version
