@@ -1,6 +1,7 @@
 ## Upcoming (TBD)
 * :sparkles: Improvements:
  * Added contribution guidelines & code of conduct.
+ * Converted JSON serialization process of `Sort` inside `Search` from string building to Gson. ([dcf2807](https://github.com/searchbox-io/Jest/commit/dcf2807d258852c91c4ecba5b7ebaf9a199cd922))
  * **[BREAKING CHANGE]** :warning: Moved getFacets method from JestResult to SearchResult ([#160](https://github.com/searchbox-io/Jest/issues/160))
  * **[BREAKING CHANGE]** :warning: Removed some of the setters from `Doc` class:
     * `void setIndex(String index)` 
