@@ -1,4 +1,4 @@
-## Upcoming (TBD)
+## v0.1.4 (14/12/2014)
 * :sparkles: Improvements:
  * Added contribution guidelines & code of conduct.
  * Converted JSON serialization process of `Sort` inside `Search` from string building to Gson. ([dcf2807](https://github.com/searchbox-io/Jest/commit/dcf2807d258852c91c4ecba5b7ebaf9a199cd922))
@@ -18,7 +18,18 @@
  
   Component | Old Version | New Version
   --- | --- | ---
-  ? | ? | ?
+  HttpCore | 4.3.2 | 4.3.3
+  HttpClient | 4.3.5 | 4.3.6
+  Log4J | 1.2.17 | 2.1
+  Gson | 2.3 | 2.3.1
+  Mockito | 1.9.5 | 1.10.8
+  JUnit | 4.11 | 4.12
+  Maven Surefire Plugin | 2.17 | 2.18
+  Maven Compiler Plugin | 3.1 | 3.2
+  Maven Source Plugin | 2.3 | 2.4
+  Maven JavaDoc Plugin | 2.10 | 2.10.1
+  Maven Coveralls Plugin | 2.2.0 | 3.0.1
+  
 
 ## v0.1.3 (21/10/2014)
 * Improvements:
