@@ -1,3 +1,16 @@
+## vUpcoming (TBD)
+* :sparkles: Improvements:
+ * 
+* :rocket: New features:
+ * 
+* :hankey: Bug fixes:
+ * Date format for the default Gson instance did not match the date format (ISO date) used in default Elasticsearch date field. ([#165](https://github.com/searchbox-io/Jest/issues/165))
+* :satellite: Dependency version upgrades:
+ 
+  Component | Old Version | New Version
+  --- | --- | ---
+
+
 ## v0.1.4 (14/12/2014)
 * :sparkles: Improvements:
  * Added contribution guidelines & code of conduct.
