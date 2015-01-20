@@ -1,6 +1,7 @@
-## vUpcoming (TBD)
+## v0.1.5 (08/02/2015)
 * :sparkles: Improvements:
- * 
+ * Minor structural refactor on `JestHttpClient`
+ * Structural and assertion refactor on test classes
 * :rocket: New features:
  * 
 * :hankey: Bug fixes:
