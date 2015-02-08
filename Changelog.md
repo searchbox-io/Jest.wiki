@@ -11,6 +11,13 @@
  
   Component | Old Version | New Version
   --- | --- | ---
+  Elasticsearch | 1.3.4 | 1.4.2
+  Lucene | 4.9.1 | 4.10.2
+  Randomizedtesting | 2.1.6 | 2.1.11
+  HttpCore | 4.3.3 | 4.4
+  HttpClient | 4.3.6 | 4.4
+  Slf4j | 1.7.7 | 1.7.10
+  Mockito | 1.10.8 | 1.10.19
 
 
 ## v0.1.4 (14/12/2014)
