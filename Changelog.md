@@ -3,7 +3,7 @@
  * Minor structural refactor on `JestHttpClient`
  * Structural and assertion refactor on test classes
 * :rocket: New features:
- * 
+ * None :disappointed: 
 * :hankey: Bug fixes:
  * Date format for the default Gson instance did not match the date format (ISO date) used in default Elasticsearch date field. ([#165](https://github.com/searchbox-io/Jest/issues/165))
  * When using `JestResult.getSourceAsObject()` method, `@JestId` annotated field on the returned object was not set if no field corresponding to `_id` was present in `source` data (e.g.: indexing was done without using class serialization flow in Jest). ([#142](https://github.com/searchbox-io/Jest/issues/142)) - [tomsen-san](https://github.com/tomsen-san)
