@@ -1,3 +1,16 @@
+## v0.1.6 (TBD)
+* :sparkles: Improvements:
+ * 
+* :rocket: New features:
+ * Aggregations in search responses is now supported. ([#146](https://github.com/searchbox-io/Jest/issues/146)) - [cfstout](https://github.com/cfstout)
+* :hankey: Bug fixes:
+ *  
+* :satellite: Dependency version upgrades:
+ 
+  Component | Old Version | New Version
+  --- | --- | ---
+  
+
 ## v0.1.5 (08/02/2015)
 * :sparkles: Improvements:
  * Minor structural refactor on `JestHttpClient`
