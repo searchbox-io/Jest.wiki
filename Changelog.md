@@ -1,6 +1,10 @@
 ## v0.1.6 (TBD)
 * :sparkles: Improvements:
- * 
+ * **[BREAKING CHANGE]** :warning: Refactored of internal server pool iteration logic - [4d6cd25](https://github.com/searchbox-io/Jest/commit/4d6cd258610f05491785b41d3ee479d3228b93d8).
+    * `RoundRobinServerList` class and `ServerList` interface is removed.
+    * In class `AbstractJestClient`, method `public LinkedHashSet<String> getServers()` is replaced by `protected int getServerPoolSize()` .
+    * In class `AbstractJestClient`, method `public void setServers(ServerList list)` is removed.
+    * In class `AbstractJestClient`, method `protected String getElasticSearchServer()` is renamed to `protected String getNextServer()`.
 * :rocket: New features:
  * Aggregations in search responses is now supported. ([#146](https://github.com/searchbox-io/Jest/issues/146)) - [cfstout](https://github.com/cfstout)
 * :hankey: Bug fixes:
