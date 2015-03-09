@@ -1,5 +1,6 @@
 ## v0.1.6 (TBD)
 * :sparkles: Improvements:
+ * Deserialization process no more swallows (parse) exceptions [#185](https://github.com/searchbox-io/Jest/pull/185) - [puszczyk](https://github.com/puszczyk).
  * **[BREAKING CHANGE]** :warning: Refactored internal server pool iteration logic - [4d6cd25](https://github.com/searchbox-io/Jest/commit/4d6cd258610f05491785b41d3ee479d3228b93d8).
     * `RoundRobinServerList` class and `ServerList` interface is removed.
     * In class `AbstractJestClient`, method `public LinkedHashSet<String> getServers()` is replaced by `protected int getServerPoolSize()` .
