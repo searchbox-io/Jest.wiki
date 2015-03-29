@@ -7,6 +7,7 @@
     * In class `AbstractJestClient`, method `public LinkedHashSet<String> getServers()` is replaced by `protected int getServerPoolSize()` .
     * In class `AbstractJestClient`, method `public void setServers(ServerList list)` is removed.
     * In class `AbstractJestClient`, method `protected String getElasticSearchServer()` is renamed to `protected String getNextServer()`.
+ * Android module _jest-droid_ is now using the official Apache Android port of the http client [httpclient-android](https://hc.apache.org/httpcomponents-client-4.3.x/android-port.html) instead of [httpclientandroidlib](https://code.google.com/p/httpclientandroidlib/) - ([#193](https://github.com/searchbox-io/Jest/issues/193)) [ee7938b](https://github.com/searchbox-io/Jest/commit/ee7938bca7ddab38874cac101c0fc58b9f35feab).
 * :rocket: New features:
  * Aggregations in search responses is now supported [#146](https://github.com/searchbox-io/Jest/issues/146) - [cfstout](https://github.com/cfstout).
 * :hankey: Bug fixes:
