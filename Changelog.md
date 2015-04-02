@@ -8,10 +8,11 @@
     * In class `AbstractJestClient`, method `public void setServers(ServerList list)` is removed.
     * In class `AbstractJestClient`, method `protected String getElasticSearchServer()` is renamed to `protected String getNextServer()`.
  * Android module _jest-droid_ is now using the official Apache Android port of the http client [httpclient-android](https://hc.apache.org/httpcomponents-client-4.3.x/android-port.html) instead of [httpclientandroidlib](https://code.google.com/p/httpclientandroidlib/) - ([#193](https://github.com/searchbox-io/Jest/issues/193)) [ee7938b](https://github.com/searchbox-io/Jest/commit/ee7938bca7ddab38874cac101c0fc58b9f35feab).
+ * Internal logging implementation is now `slf4j-log4j12` binding instead of `log4j-slf4j`; this change has no effect to users - [bc3178a](https://github.com/searchbox-io/Jest/commit/bc3178a1a0be0a5706fd4f6470d4956544171b94).
 * :rocket: New features:
  * Aggregations in search responses is now supported [#146](https://github.com/searchbox-io/Jest/issues/146) - [cfstout](https://github.com/cfstout).
 * :hankey: Bug fixes:
- *  
+ * `NodesInfo` action was using an undocumented way of passing requested info sections to Elasticsearch which is no longer supported - [2ea8c15](https://github.com/searchbox-io/Jest/commit/2ea8c1534b0685b779dd42bdd6892635ae49bf79).
 * :satellite: Dependency version upgrades:
  
   Component | Old Version | New Version
