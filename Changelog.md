@@ -11,6 +11,7 @@
  * Internal logging implementation is now `slf4j-log4j12` binding instead of `log4j-slf4j`; this change has no effect to users - [bc3178a](https://github.com/searchbox-io/Jest/commit/bc3178a1a0be0a5706fd4f6470d4956544171b94).
 * :rocket: New features:
  * Aggregations in search responses is now supported [#146](https://github.com/searchbox-io/Jest/issues/146) - [cfstout](https://github.com/cfstout).
+ * It is now possible to retrieve [the sort value](http://www.elastic.co/guide/en/elasticsearch/guide/current/sorting-by-distance.html) of a hit in a search result [#188](https://github.com/searchbox-io/Jest/pull/188) - [edreyer](https://github.com/edreyer).
 * :hankey: Bug fixes:
  * `NodesInfo` action was using an undocumented way of passing requested info sections to Elasticsearch which is no longer supported - [2ea8c15](https://github.com/searchbox-io/Jest/commit/2ea8c1534b0685b779dd42bdd6892635ae49bf79).
 * :satellite: Dependency version upgrades:
