@@ -1,4 +1,4 @@
-## v0.1.6 (TBD)
+## v0.1.6 (17/05/2015)
 * :sparkles: Improvements:
  * Most `Action` implementations (with a payload) now have their own `equals` and `hashCode` implementations [#180](https://github.com/searchbox-io/Jest/issues/180) - [ce215ee](https://github.com/searchbox-io/Jest/commit/ce215ee389a58f01ec520b4fcc49ec14ffe15811).
  * Deserialization process no more swallows (parse) exceptions [#185](https://github.com/searchbox-io/Jest/pull/185) - [puszczyk](https://github.com/puszczyk).
@@ -13,6 +13,7 @@
  * Aggregations in search responses is now supported [#146](https://github.com/searchbox-io/Jest/issues/146) - [cfstout](https://github.com/cfstout).
  * It is now possible to retrieve [the sort value](http://www.elastic.co/guide/en/elasticsearch/guide/current/sorting-by-distance.html) of a hit in a search result [#188](https://github.com/searchbox-io/Jest/pull/188) - [edreyer](https://github.com/edreyer).
  * `DeleteMapping` action is implemented [#190](https://github.com/searchbox-io/Jest/pull/190) - [FrancoisThareau](https://github.com/FrancoisThareau).
+ * `Suggest` action is implemented [#156](https://github.com/searchbox-io/Jest/pull/156) - [ldez](https://github.com/ldez) & [0a9c7a6](https://github.com/searchbox-io/Jest/commit/0a9c7a675a8e87423b22428608c675453b7f792a).
 * :hankey: Bug fixes:
  * `NodesInfo` action was using an undocumented way of passing requested info sections to Elasticsearch which is no longer supported - [2ea8c15](https://github.com/searchbox-io/Jest/commit/2ea8c1534b0685b779dd42bdd6892635ae49bf79).
 * :satellite: Dependency version upgrades:
