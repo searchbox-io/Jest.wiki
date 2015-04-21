@@ -14,6 +14,7 @@
  * It is now possible to retrieve [the sort value](http://www.elastic.co/guide/en/elasticsearch/guide/current/sorting-by-distance.html) of a hit in a search result [#188](https://github.com/searchbox-io/Jest/pull/188) - [edreyer](https://github.com/edreyer).
  * `DeleteMapping` action is implemented [#190](https://github.com/searchbox-io/Jest/pull/190) - [FrancoisThareau](https://github.com/FrancoisThareau).
  * `Suggest` action is implemented [#156](https://github.com/searchbox-io/Jest/pull/156) - [ldez](https://github.com/ldez) & [0a9c7a6](https://github.com/searchbox-io/Jest/commit/0a9c7a675a8e87423b22428608c675453b7f792a).
+ * [Authentication](https://github.com/searchbox-io/Jest/tree/master/jest#authentication), [HTTP/SSL](https://github.com/searchbox-io/Jest/tree/master/jest#https--ssl) and [proxy](https://github.com/searchbox-io/Jest/tree/master/jest#proxy) usage is now directly supported through `HttpClientConfig`.
 * :hankey: Bug fixes:
  * `NodesInfo` action was using an undocumented way of passing requested info sections to Elasticsearch which is no longer supported - [2ea8c15](https://github.com/searchbox-io/Jest/commit/2ea8c1534b0685b779dd42bdd6892635ae49bf79).
 * :satellite: Dependency version upgrades:
