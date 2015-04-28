@@ -10,11 +10,13 @@
  * Android module _jest-droid_ is now using the official Apache Android port of the http client [httpclient-android](https://hc.apache.org/httpcomponents-client-4.3.x/android-port.html) instead of [httpclientandroidlib](https://code.google.com/p/httpclientandroidlib/) - ([#193](https://github.com/searchbox-io/Jest/issues/193)) [ee7938b](https://github.com/searchbox-io/Jest/commit/ee7938bca7ddab38874cac101c0fc58b9f35feab).
  * Internal logging implementation is now `slf4j-log4j12` binding instead of `log4j-slf4j`; this change has no effect to users - [bc3178a](https://github.com/searchbox-io/Jest/commit/bc3178a1a0be0a5706fd4f6470d4956544171b94).
 * :rocket: New features:
+ * [Authentication](https://github.com/searchbox-io/Jest/tree/master/jest#authentication), [HTTP/SSL](https://github.com/searchbox-io/Jest/tree/master/jest#https--ssl) and [proxy](https://github.com/searchbox-io/Jest/tree/master/jest#proxy) usage is now directly supported through `HttpClientConfig`.
  * Aggregations in search responses is now supported [#146](https://github.com/searchbox-io/Jest/issues/146) - [cfstout](https://github.com/cfstout).
  * It is now possible to retrieve [the sort value](http://www.elastic.co/guide/en/elasticsearch/guide/current/sorting-by-distance.html) of a hit in a search result [#188](https://github.com/searchbox-io/Jest/pull/188) - [edreyer](https://github.com/edreyer).
  * `DeleteMapping` action is implemented [#190](https://github.com/searchbox-io/Jest/pull/190) - [FrancoisThareau](https://github.com/FrancoisThareau).
  * `Suggest` action is implemented [#156](https://github.com/searchbox-io/Jest/pull/156) - [ldez](https://github.com/ldez) & [0a9c7a6](https://github.com/searchbox-io/Jest/commit/0a9c7a675a8e87423b22428608c675453b7f792a).
- * [Authentication](https://github.com/searchbox-io/Jest/tree/master/jest#authentication), [HTTP/SSL](https://github.com/searchbox-io/Jest/tree/master/jest#https--ssl) and [proxy](https://github.com/searchbox-io/Jest/tree/master/jest#proxy) usage is now directly supported through `HttpClientConfig`.
+ * Cluster actions `UpdateSettings` and `GetSettings` are implemented - [e6bb9ad](https://github.com/searchbox-io/Jest/commit/e6bb9ad1ad59be7d7d54c4f6ffe24cf8934b3477). 
+ * `SearchShards` action is implemented [#198](https://github.com/searchbox-io/Jest/issues/198).
 * :hankey: Bug fixes:
  * `NodesInfo` action was using an undocumented way of passing requested info sections to Elasticsearch which is no longer supported - [2ea8c15](https://github.com/searchbox-io/Jest/commit/2ea8c1534b0685b779dd42bdd6892635ae49bf79).
 * :satellite: Dependency version upgrades:
