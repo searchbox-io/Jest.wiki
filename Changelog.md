@@ -11,6 +11,7 @@
  * Internal logging implementation is now `slf4j-log4j12` binding instead of `log4j-slf4j`; this change has no effect to users - [bc3178a](https://github.com/searchbox-io/Jest/commit/bc3178a1a0be0a5706fd4f6470d4956544171b94).
  * `AbstractAction` can now handle *clean api* parameters (parameters that are passed to Elasticsearch as comma separated values within the URL) and regular HTTP parameters at the same time for a single request/action - [a607910](https://github.com/searchbox-io/Jest/commit/a607910bcf63bda509842ae6a2eca49ad74a3ea4). Due to this refactor, clean api actions `NodesInfo`, `NodesStats`, and `State` had some **[BREAKING CHANGE]**s:
    * Optional field selector methods in builders now do not take any parameters and are prefixed with `with` (i.e.: `NodesStats.Builder.jvm(boolean value)` is now `NodesStats.Builder.withJvm()`).
+ * **[BREAKING CHANGE]** :warning: Removed obsolete methods from `AbstractAction`: `isValid`, `isBulkOperation`, `setBulkOperation`, `setCleanApi`.
 * :rocket: New features:
  * [Authentication](https://github.com/searchbox-io/Jest/tree/master/jest#authentication), [HTTP/SSL](https://github.com/searchbox-io/Jest/tree/master/jest#https--ssl) and [proxy](https://github.com/searchbox-io/Jest/tree/master/jest#proxy) usage is now directly supported through `HttpClientConfig`.
  * Aggregations in search responses is now supported [#146](https://github.com/searchbox-io/Jest/issues/146) - [cfstout](https://github.com/cfstout). 
