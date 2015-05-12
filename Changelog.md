@@ -21,6 +21,7 @@
  * `Suggest` action is implemented [#156](https://github.com/searchbox-io/Jest/pull/156) - [ldez](https://github.com/ldez) & [0a9c7a6](https://github.com/searchbox-io/Jest/commit/0a9c7a675a8e87423b22428608c675453b7f792a).
  * Cluster actions `UpdateSettings` and `GetSettings` are implemented - [e6bb9ad](https://github.com/searchbox-io/Jest/commit/e6bb9ad1ad59be7d7d54c4f6ffe24cf8934b3477). 
  * `SearchShards` action is implemented [#198](https://github.com/searchbox-io/Jest/issues/198).
+ * Request compression can now be enabled via `ClientConfig.Builder.requestCompressionEnabled(boolean isRequestCompressionEnabled)`, the setting `http.compression` also needs to set on the server side for this to work - [8577a09](https://github.com/searchbox-io/Jest/commit/8577a09f0040b7ab1ccccfdab78e7ee326a47c64).
 * :hankey: Bug fixes:
  * `NodesInfo` action was using an undocumented way of passing requested info sections to Elasticsearch which is no longer supported - [2ea8c15](https://github.com/searchbox-io/Jest/commit/2ea8c1534b0685b779dd42bdd6892635ae49bf79).
 * :satellite: Dependency version upgrades:
