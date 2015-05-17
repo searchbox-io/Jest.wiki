@@ -28,7 +28,24 @@
  
   Component | Old Version | New Version
   --- | --- | ---
-  
+  *Compile Scope* ||
+  [Apache Commons Lang](http://mvnrepository.com/artifact/org.apache.commons/commons-lang3) | 3.3.2 | 3.4
+  [Apache HttpAsyncClient](http://mvnrepository.com/artifact/org.apache.httpcomponents/httpasyncclient) | 4.0.2 | 4.1
+  [Apache HttpClient](http://mvnrepository.com/artifact/org.apache.httpcomponents/httpclient) | 4.4 | 4.4.1
+  [Apache HttpCore NIO](http://mvnrepository.com/artifact/org.apache.httpcomponents/httpcore-nio) | 4.4 | 4.4.1
+  [SLF4J API Module](http://mvnrepository.com/artifact/org.slf4j/slf4j-api) | 1.7.10 | 1.7.12
+  *Provided Scope* ||
+  [SLF4J LOG4J 12 Binding](http://mvnrepository.com/artifact/org.slf4j/slf4j-log4j12) | 1.7.10 | 1.7.12
+  *Test Scope* ||
+  [Elasticsearch](http://mvnrepository.com/artifact/org.elasticsearch/elasticsearch) | 1.4.2 | 1.5.2 
+  [Lucene Test Framework](http://mvnrepository.com/artifact/org.apache.lucene/lucene-test-framework) | 4.10.2 | 4.10.4 
+  *Plugin Scope* ||
+  [Maven Surefire Plugin](http://mvnrepository.com/artifact/org.apache.maven.plugins/maven-surefire-plugin) | 2.18 | 2.18.1 
+  [Apache Maven Compiler Plugin](http://mvnrepository.com/artifact/org.apache.maven.plugins/maven-compiler-plugin) | 3.2 | 3.3  
+  [Maven Release Plugin](http://mvnrepository.com/artifact/org.apache.maven.plugins/maven-release-plugin) | 2.5 | 2.5.2  
+  [Apache Maven Javadoc Plugin](http://mvnrepository.com/artifact/org.apache.maven.plugins/maven-javadoc-plugin) | 2.10.1 | 2.10.3  
+  [Coveralls Maven Plugin](http://mvnrepository.com/artifact/org.eluder.coveralls/coveralls-maven-plugin) | 3.0.1 | 3.1.0 
+  [Mojo's Maven Plugin For Cobertura](http://mvnrepository.com/artifact/org.codehaus.mojo/cobertura-maven-plugin) | 2.6 | 2.7 
 
 ## v0.1.5 (08/02/2015)
 * :sparkles: Improvements:
