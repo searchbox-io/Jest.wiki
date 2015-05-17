@@ -13,6 +13,7 @@
    * Optional field selector methods in builders now do not take any parameters and are prefixed with `with` (i.e.: `NodesStats.Builder.jvm(boolean value)` is now `NodesStats.Builder.withJvm()`).
  * **[BREAKING CHANGE]** :warning: Removed obsolete methods from `AbstractAction`: `isValid`, `isBulkOperation`, `setBulkOperation`, `setCleanApi`.
  * Default URI scheme for discovered nodes can now be set when constructing the client via `ClientConfig.Builder.defaultSchemeForDiscoveredNodes(String scheme)` [#196](https://github.com/searchbox-io/Jest/issues/196).
+ * Added copying constructors to result classes to make extending easier.
 * :rocket: New features:
  * [Authentication](https://github.com/searchbox-io/Jest/tree/master/jest#authentication), [HTTP/SSL](https://github.com/searchbox-io/Jest/tree/master/jest#https--ssl) and [proxy](https://github.com/searchbox-io/Jest/tree/master/jest#proxy) usage is now directly supported through `HttpClientConfig`.
  * Aggregations in search responses is now supported [#146](https://github.com/searchbox-io/Jest/issues/146) - [cfstout](https://github.com/cfstout). 
