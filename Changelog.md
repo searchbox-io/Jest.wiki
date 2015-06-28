@@ -1,3 +1,12 @@
+## upcoming
+* :sparkles: Improvements:
+ * **[BREAKING CHANGE]** :warning: All action class constructors are now in `protected` access level. Classes that were previously on `public` level: `Health`, `NodesHotThreads`, `NodesInfo`, `NodesShutdown`, `NodesStats`, `State`, `Bulk`, `Count`, `DeleteByQuery`, `MultiGet`, `MultiSearch`, `Percolate`, `SearchScroll`, `Analyze`, `ClearCache`, `CloseIndex`, `CreateIndex`, `DeleteIndex`, `IndicesExists`, `OpenIndex`, `DeleteMapping`, `PutMapping`, `DeleteTemplate`, `PutTemplate`, `GetTemplate`, `TemplateAction`.
+* :rocket: New features:
+* :hankey: Bug fixes:
+ * Fixed a bug which could cause a `NullPointerException` when `TermsAggregation` was used against an older Elasticsearch server version. ([#210](https://github.com/searchbox-io/Jest/pull/210)) - [Vlas Shatokhin](https://github.com/VlasShatokhin)
+* :satellite: Dependency version upgrades:
+
+
 ## v0.1.6 (17/05/2015)
 * :sparkles: Improvements:
  * Most `Action` implementations (with a payload) now have their own `equals` and `hashCode` implementations [#180](https://github.com/searchbox-io/Jest/issues/180) - [ce215ee](https://github.com/searchbox-io/Jest/commit/ce215ee389a58f01ec520b4fcc49ec14ffe15811).
