@@ -1,9 +1,12 @@
 ## upcoming
 * :sparkles: Improvements:
  * **[BREAKING CHANGE]** :warning: All action class constructors are now in `protected` access level. Classes that were previously on `public` level: `Health`, `NodesHotThreads`, `NodesInfo`, `NodesShutdown`, `NodesStats`, `State`, `Bulk`, `Count`, `DeleteByQuery`, `MultiGet`, `MultiSearch`, `Percolate`, `SearchScroll`, `Analyze`, `ClearCache`, `CloseIndex`, `CreateIndex`, `DeleteIndex`, `IndicesExists`, `OpenIndex`, `DeleteMapping`, `PutMapping`, `DeleteTemplate`, `PutTemplate`, `GetTemplate`, `TemplateAction`.
+ * Replaced `HashMap` instances with `LinkedHashMap` for element order preservation and predictability (where it matters) - [bd7c793](https://github.com/searchbox-io/Jest/commit/bd7c793c7da5cda145620890ee2351473a9f3ed5).
 * :rocket: New features:
+ * `Bulk` action now returns a `BulkResult` which provides access to individual items in a bulk response. ([#208](https://github.com/searchbox-io/Jest/issues/208))
 * :hankey: Bug fixes:
  * Fixed a bug which could cause a `NullPointerException` when `TermsAggregation` was used against an older Elasticsearch server version. ([#210](https://github.com/searchbox-io/Jest/pull/210)) - [Vlas Shatokhin](https://github.com/VlasShatokhin)
+ * `Bulk` action now considers the `errors` field in response when reporting success. ([#208](https://github.com/searchbox-io/Jest/issues/208))
 * :satellite: Dependency version upgrades:
 
 
