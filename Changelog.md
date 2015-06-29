@@ -5,9 +5,9 @@
  * **[BREAKING CHANGE]** :warning: All action class constructors are now in `protected` access level. Classes that were previously on `public` level: `Health`, `NodesHotThreads`, `NodesInfo`, `NodesShutdown`, `NodesStats`, `State`, `Bulk`, `Count`, `DeleteByQuery`, `MultiGet`, `MultiSearch`, `Percolate`, `SearchScroll`, `Analyze`, `ClearCache`, `CloseIndex`, `CreateIndex`, `DeleteIndex`, `IndicesExists`, `OpenIndex`, `DeleteMapping`, `PutMapping`, `DeleteTemplate`, `PutTemplate`, `GetTemplate`, `TemplateAction`.
 * :rocket: New features:
  * `Bulk` action now returns a `BulkResult` which provides access to individual items in a bulk response. ([#208](https://github.com/searchbox-io/Jest/issues/208))
- * Added `CreateIndexedScript` and `DeleteIndexedScript` actions for dealing with [scripts](https://www.elastic.co/guide/en/elasticsearch/reference/current/modules-scripting.html). ([#213](https://github.com/searchbox-io/Jest/pull/213)) - [sunilalmond](https://github.com/sunilalmond)
+ * Added `CreateIndexedScript` and `DeleteIndexedScript` actions for dealing with [scripts](https://www.elastic.co/guide/en/elasticsearch/reference/current/modules-scripting.html). ([#213](https://github.com/searchbox-io/Jest/pull/213)) - [nitram509](https://github.com/nitram509)
 * :hankey: Bug fixes:
- * Fixed a bug which could cause a `NullPointerException` when `TermsAggregation` was used against an older Elasticsearch server version. ([#210](https://github.com/searchbox-io/Jest/pull/210)) - [nitram509](https://github.com/nitram509)
+ * Fixed a bug which could cause a `NullPointerException` when `TermsAggregation` was used against an older Elasticsearch server version. ([#210](https://github.com/searchbox-io/Jest/pull/210)) - [VlasShatokhin](https://github.com/VlasShatokhin)
  * `Bulk` action now considers the `errors` field in response when reporting success. ([#208](https://github.com/searchbox-io/Jest/issues/208))
 * :satellite: Dependency version upgrades:
 
