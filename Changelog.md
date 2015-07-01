@@ -9,6 +9,7 @@
 * :hankey: Bug fixes:
  * Fixed a bug which could cause a `NullPointerException` when `TermsAggregation` was used against an older Elasticsearch server version. ([#210](https://github.com/searchbox-io/Jest/pull/210)) - [VlasShatokhin](https://github.com/VlasShatokhin)
  * `Bulk` action now considers the `errors` field in response when reporting success. ([#208](https://github.com/searchbox-io/Jest/issues/208))
+ * Async client now has all the config options (timeout, maxConn etc.) set on it correctly. ([#219](https://github.com/searchbox-io/Jest/issues/219))
 * :satellite: Dependency version upgrades:
 
 
