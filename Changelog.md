@@ -9,6 +9,7 @@
 * :rocket: New features:
  * `Bulk` action now returns a `BulkResult` which provides access to individual items in a bulk response. ([#208](https://github.com/searchbox-io/Jest/issues/208))
  * Added `CreateIndexedScript`, `DeleteIndexedScript` and `GetIndexedScript` actions for dealing with [indexed scripts](https://www.elastic.co/guide/en/elasticsearch/reference/current/modules-scripting.html). ([#213](https://github.com/searchbox-io/Jest/pull/213)) - [nitram509](https://github.com/nitram509)
+ * Added support for [Cat API](https://www.elastic.co/guide/en/elasticsearch/reference/1.6/cat.html). ([#224](https://github.com/searchbox-io/Jest/pull/224)) - [bartekbp](https://github.com/bartekbp)
 * :hankey: Bug fixes:
  * Fixed a bug which could cause a `NullPointerException` when `TermsAggregation` was used against an older Elasticsearch server version. ([#210](https://github.com/searchbox-io/Jest/pull/210)) - [VlasShatokhin](https://github.com/VlasShatokhin)
  * `Bulk` action now considers the `errors` field in response when reporting success. ([#208](https://github.com/searchbox-io/Jest/issues/208))
