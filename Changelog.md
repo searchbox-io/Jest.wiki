@@ -1,4 +1,4 @@
-## upcoming
+## v0.1.7 (16/08/2015)
 * :sparkles: Improvements:
  * Replaced `HashMap` instances with `LinkedHashMap` for element order preservation and predictability (where it matters) - [bd7c793](https://github.com/searchbox-io/Jest/commit/bd7c793c7da5cda145620890ee2351473a9f3ed5).
  * Added fields `index`, `type` and `score` to `SearchResult.Hit`. ([#218](https://github.com/searchbox-io/Jest/pull/218)) - [sunilalmond](https://github.com/sunilalmond)
