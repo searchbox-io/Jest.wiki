@@ -14,8 +14,18 @@
  * Fixed a bug which could cause a `NullPointerException` when `TermsAggregation` was used against an older Elasticsearch server version. ([#210](https://github.com/searchbox-io/Jest/pull/210)) - [VlasShatokhin](https://github.com/VlasShatokhin)
  * `Bulk` action now considers the `errors` field in response when reporting success. ([#208](https://github.com/searchbox-io/Jest/issues/208))
  * Async client now has all the config options (timeout, maxConn etc.) set on it correctly. ([#219](https://github.com/searchbox-io/Jest/issues/219))
+ * Fixed faulty code that did not pass the connection timeout property to the HttpClient correctly.  ([#227](https://github.com/searchbox-io/Jest/issues/227)) - [gunnarmorling](https://github.com/gunnarmorling)
 * :satellite: Dependency version upgrades:
-
+ 
+  Component | Old Version | New Version
+  --- | --- | ---
+  *Compile Scope* ||
+  [Apache HttpClient](http://mvnrepository.com/artifact/org.apache.httpcomponents/httpclient) | 4.4.1 | 4.5
+  [SLF4J Android Binding](http://mvnrepository.com/artifact/org.slf4j/slf4j-android) | 1.6.1-RC1 | 1.7.12
+  *Test Scope* ||
+  [Elasticsearch](http://mvnrepository.com/artifact/org.elasticsearch/elasticsearch) | 1.5.2 | 1.7.1 
+  [RandomizedTesting Randomized Runner](http://mvnrepository.com/artifact/com.carrotsearch.randomizedtesting/randomizedtesting-runner) | 2.1.11 | 2.1.14
+  [Apache Groovy](http://mvnrepository.com/artifact/org.codehaus.groovy/groovy-all) | 2.4.0 | 2.4.4
 
 ## v0.1.6 (17/05/2015)
 * :sparkles: Improvements:
