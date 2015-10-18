@@ -1,3 +1,17 @@
+## v2.0.0 (*planned: November 2015*)
+* First version that is compatible with _Elasticsearch 2.0.0_!
+* Huge thanks to [andrejserafim](https://github.com/andrejserafim) for taking the initiative for the update to es-2.0.0.
+* **[BREAKING CHANGES since Jest v1.0.0]** :warning:
+
+Status | ES API | Jest API | Notes
+--- | --- | --- | ---
+**REMOVED** | [More Like This](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-more-like-this.html) | `MoreLikeThis` | Removed in 2.0, instead use the [More Like This Query](https://www.elastic.co/guide/en/elasticsearch/reference/2.0/query-dsl-mlt-query.html).
+**REMOVED** | [Facets](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-facets.html) | `Facet` `DateHistogramFacet` `FilterFacet` `GeoDistanceFacet` `HistogramFacet` `QueryFacet` `RangeFacet` `StatisticalFacet` `TermsFacet` `TermsStatsFacet` `SearchResult.getFacets()` | Facets are deprecated and removed. You are encouraged to migrate to [aggregations](https://www.elastic.co/guide/en/elasticsearch/reference/2.0/search-aggregations.html) instead.
+**REMOVED** | [Index Status](https://www.elastic.co/guide/en/elasticsearch/reference/current/indices-status.html) | `Status` | The index _status API has been replaced with the [Indices Stats](https://www.elastic.co/guide/en/elasticsearch/reference/2.0/indices-stats.html) and [Indices Recovery](https://www.elastic.co/guide/en/elasticsearch/reference/2.0/indices-recovery.html) APIs.
+**REMOVED** | [Search Type](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-request-search-type.html) | `SearchType.FS_QUERY_AND_FETCH` `SearchType.QUERY_AND_FETCH` | These 2 search types are removed from ES API and from the Jest SearchType enum.
+**CHANGED** | [Analyze](https://www.elastic.co/guide/en/elasticsearch/reference/1.7/indices-analyze.html) | `Analyze.Builder.source(Object)` | Replaced with `Analyze.Builder.text(String / Collection<? extends String>)`
+**WARNING** | [Delete By Query](https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-delete-by-query.html) | `DeleteByQuery` | [API replaced with a plugin in 2.0](https://www.elastic.co/blog/core-delete-by-query-is-a-plugin). We are keeping the action class in Jest because it works with the plugin.
+
 ## v1.0.0 (*planned: November 2015*)
 ...
 
