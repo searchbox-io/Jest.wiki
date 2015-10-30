@@ -1,4 +1,4 @@
-## v2.0.0 (*planned: November 2015*)
+## v2.0.0 (*planned: 15/11/2015*)
 * First version that is compatible with _Elasticsearch 2.0.0_!
 * Huge thanks to [andrejserafim](https://github.com/andrejserafim) for taking the initiative for the update to es-2.0.0.
 * **[BREAKING CHANGES since Jest v1.0.0]** :warning:
@@ -12,7 +12,7 @@ Status | ES API | Jest API | Notes
 **CHANGED** | [Analyze](https://www.elastic.co/guide/en/elasticsearch/reference/1.7/indices-analyze.html) | `Analyze.Builder.source(Object)` | Replaced with `Analyze.Builder.text(String / Collection<? extends String>)`
 **WARNING** | [Delete By Query](https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-delete-by-query.html) | `DeleteByQuery` | [API replaced with a plugin in 2.0](https://www.elastic.co/blog/core-delete-by-query-is-a-plugin). We are keeping the action class in Jest because it works with the plugin.
 
-## v1.0.0 (*planned: November 2015*)
+## v1.0.0 (*planned: 15/11/2015*)
 ...
 
 ## v0.1.7 (16/08/2015)
