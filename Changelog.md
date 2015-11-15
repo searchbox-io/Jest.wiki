@@ -12,6 +12,16 @@ Status | ES API | Jest API | Notes
 **CHANGED** | [Analyze](https://www.elastic.co/guide/en/elasticsearch/reference/1.7/indices-analyze.html) | `Analyze.Builder.source(Object)` | Replaced with `Analyze.Builder.text(String / Collection<? extends String>)`
 **WARNING** | [Delete By Query](https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-delete-by-query.html) | `DeleteByQuery` | [API replaced with a plugin in 2.0](https://www.elastic.co/blog/core-delete-by-query-is-a-plugin). We are keeping the action class in Jest because it works with the plugin.
 
+* :satellite: Dependency version upgrades:
+ 
+  Component | Old Version | New Version
+  --- | --- | ---
+  *Test Scope* ||
+  [Elasticsearch](http://mvnrepository.com/artifact/org.elasticsearch/elasticsearch) | 1.7.1 | 2.0.0
+  [Elasticsearch Delete By Query plugin](http://mvnrepository.com/artifact/org.elasticsearch.plugin/delete-by-query) | - | 2.0.0
+  Lucene | 4.10.4 | 5.2.1
+  Randomized Testing | 2.1.14 | 2.1.16
+
 ## v1.0.0 (15/11/2015)
 * :sparkles: Improvements:
  * Lazy instantiate socket factories, route planners and session strategies in `HttpClientConfig.Builder`.  ([#252](https://github.com/searchbox-io/Jest/pull/252) - [poblish](https://github.com/poblish) & [35d5617](https://github.com/searchbox-io/Jest/commit/35d561780dc7fe50d82c5c42d6b75af053cb57af))
