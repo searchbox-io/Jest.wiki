@@ -1,4 +1,4 @@
-## v2.0.0 (*planned: 15/11/2015*)
+## v2.0.0 (15/11/2015)
 * First version that is compatible with _Elasticsearch 2.0.0_!
 * Huge thanks to [andrejserafim](https://github.com/andrejserafim) for taking the initiative for the update to es-2.0.0.
 * **[BREAKING CHANGES since Jest v1.0.0]** :warning:
@@ -12,8 +12,29 @@ Status | ES API | Jest API | Notes
 **CHANGED** | [Analyze](https://www.elastic.co/guide/en/elasticsearch/reference/1.7/indices-analyze.html) | `Analyze.Builder.source(Object)` | Replaced with `Analyze.Builder.text(String / Collection<? extends String>)`
 **WARNING** | [Delete By Query](https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-delete-by-query.html) | `DeleteByQuery` | [API replaced with a plugin in 2.0](https://www.elastic.co/blog/core-delete-by-query-is-a-plugin). We are keeping the action class in Jest because it works with the plugin.
 
-## v1.0.0 (*planned: 15/11/2015*)
-...
+## v1.0.0 (15/11/2015)
+* :sparkles: Improvements:
+ * Lazy instantiate socket factories, route planners and session strategies in `HttpClientConfig.Builder`.  ([#252](https://github.com/searchbox-io/Jest/pull/252) - [poblish](https://github.com/poblish) & [35d5617](https://github.com/searchbox-io/Jest/commit/35d561780dc7fe50d82c5c42d6b75af053cb57af))
+ * Overall cleanup of poms, imports and unnecessary casts in equals methods. ([#249](https://github.com/searchbox-io/Jest/pull/249) - [nicoruti](https://github.com/nicoruti))
+* :rocket: New features:
+ * Added `JestResult.getSourceAsString()` method that returns the `source` element in response JSON as raw string. ([#249](https://github.com/searchbox-io/Jest/pull/249) - [nicoruti](https://github.com/nicoruti))
+* :hankey: Bug fixes:
+ * Fixed the case where `MultiSearch` action was erroneously wrapping individual search bodies in `query` elements. ([#245](https://github.com/searchbox-io/Jest/issues/245) - [hlassiege](https://github.com/hlassiege) & [2bc7afc](https://github.com/searchbox-io/Jest/commit/2bc7afc98e5ef3f23e61e5a27b749a70c79f92ce) & [97b4cf4](https://github.com/searchbox-io/Jest/commit/97b4cf46871f010c4a45efd10071982b57a1041a))
+* :satellite: Dependency version upgrades:
+ 
+  Component | Old Version | New Version
+  --- | --- | ---
+  *Compile Scope* ||
+  [Apache HttpCore](http://mvnrepository.com/artifact/org.apache.httpcomponents/httpcore) | 4.4.1 | 4.4.4
+  [Apache HttpClient](http://mvnrepository.com/artifact/org.apache.httpcomponents/httpclient) | 4.5 | 4.5.1
+  [Apache HttpAsyncClient](http://mvnrepository.com/artifact/org.apache.httpcomponents/httpasyncclient) | 4.1 | 4.1.1
+  [GSON](http://mvnrepository.com/artifact/com.google.code.gson/gson) | 2.3.1 | 2.4
+  [SLF4J API](http://mvnrepository.com/artifact/org.slf4j/slf4j-api) | 1.7.12 | 1.7.13
+  [SLF4J Android Binding](http://mvnrepository.com/artifact/org.slf4j/slf4j-android) | 1.7.12 | 1.7.13
+  *Plugins* ||
+  [Surefire](http://mvnrepository.com/artifact/org.apache.maven.plugins/maven-surefire-plugin) | 2.18.1 | 2.19
+  [Coveralls](http://mvnrepository.com/artifact/org.eluder.coveralls/coveralls-maven-plugin) | 3.1.0 | 4.0.0
+
 
 ## v0.1.7 (16/08/2015)
 * :sparkles: Improvements:
