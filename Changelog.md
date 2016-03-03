@@ -1,3 +1,9 @@
+## v2.0.1 (02/03/2016)
+ * ...
+
+## v1.0.1 (02/03/2016)
+ * ...
+
 ## v2.0.0 (15/11/2015)
 * First version that is compatible with _Elasticsearch 2.0.0_!
 * Huge thanks to [andrejserafim](https://github.com/andrejserafim) for taking the initiative for the update to es-2.0.0.
