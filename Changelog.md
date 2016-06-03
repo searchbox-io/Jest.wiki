@@ -2,7 +2,17 @@
  * Please check the git log
 
 ## >= v1.0.1
- * Please check the git log
+ * :satellite: Dependency version upgrades:
+ 
+  Component | Old Version | New Version
+  --- | --- | ---
+  *Compile Scope* | |
+  Elasticsearch | 1.7.1 | 1.7.5
+  HttpClient | 4.5.1 | 4.5.2
+  Guava | 18.0 | 19.0
+  Gson | 2.4 | 2.6.2
+  *Plugin Scope* | |
+  Surefire | 2.19 | 2.19.1
 
 ## v2.0.0 (15/11/2015)
 * First version that is compatible with _Elasticsearch 2.0.0_!
