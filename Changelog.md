@@ -1,7 +1,8 @@
 ## >= v2.0.1
- * Please check the git log
+ * Please see the git log
 
 ## >= v1.0.1
+ * Please see the git log
  * :satellite: Dependency version upgrades:
  
   Component | Old Version | New Version
