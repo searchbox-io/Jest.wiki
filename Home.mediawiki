@@ -1,4 +1,0 @@
-Welcome to the Jest wiki!
-
-* See the [[Changelog|Changelog]].
-* Show how you use Jest in [[Usage Samples]].
