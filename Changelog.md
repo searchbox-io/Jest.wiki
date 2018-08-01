@@ -1,3 +1,25 @@
+## >= v6.3.0
+ * First version compatible with ES6
+
+Status | ES API | Jest API | Notes
+--- | --- | --- | ---
+**REMOVED** | [Percolator](https://www.elastic.co/guide/en/elasticsearch/reference/5.6/search-percolate.html) | `Percolator` | Removed due to deprecation, instead use the [Percolate Query](https://www.elastic.co/guide/en/elasticsearch/reference/6.3/query-dsl-percolate-query.html).
+**REMOVED** | [Suggest](https://www.elastic.co/guide/en/elasticsearch/reference/2.4/search-suggesters.html) | `Suggest` | Removed due to deprecation, instead use the [Suggesters](https://www.elastic.co/guide/en/elasticsearch/reference/6.3/search-suggesters.html).
+**REMOVED** | [Field Stats](https://www.elastic.co/guide/en/elasticsearch/reference/5.6/search-field-stats.html) | `Field Stats`  | [Field Stats](https://www.elastic.co/guide/en/elasticsearch/reference/5.6/search-field-stats.html) is deprecated and removed, use [Field Capabilities](https://www.elastic.co/guide/en/elasticsearch/reference/6.3/search-field-caps.html) instead.
+**CHANGED** | [Analyze](https://www.elastic.co/guide/en/elasticsearch/reference/6.3/indices-analyze.html) | `Analyze` | Requests to `_analyze` does not take `analyzer` type as a parameter anymore, pass the `analyzer` type in request body instead. Analyzers must have a `text` field now. Analyzers now accept multiple filters.
+**CHANGED** | [Scripting](https://www.elastic.co/guide/en/elasticsearch/reference/6.3/modules-scripting.html) | `AbstractStoredScript` | Requests to `_scripts` does not take `lang` as the parameter anymore, specify the `lang` in the body instead. 
+
+* :satellite: Dependency version upgrades:
+ 
+  Component | Old Version | New Version
+  --- | --- | ---
+  *Test Scope* ||
+  Elasticsearch | 5.3.2 | 6.3.1
+  Lucene | 6.4.2 | 7.3.1
+
+* :sparkles: Improvements:
+* Default scripting language is set to `PAINLESS` in order to reflect the ES6 default scripting language.
+
 ## >= v2.0.1
  * Please see the git log
 
