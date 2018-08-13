@@ -1,5 +1,5 @@
 ## >= v6.3.0
- * First version compatible with ES6
+ * Jest for ES6.
 
 Status | ES API | Jest API | Notes
 --- | --- | --- | ---
