@@ -1,5 +1,13 @@
-## >= v6.3.0
+## >= v6.3.1
  * Jest for ES6.
+
+Status | ES API | Jest API | Notes
+--- | --- | --- | ---
+**CHANGED** | [Create Index](https://www.elastic.co/guide/en/elasticsearch/reference/current/indices-create-index.html) | `CreateIndex` | Now there exist separate methods for setting `aliases`, `mappings` and `settings`. Adding a `payload` ignores all other fields. These fields can be added as Map Objects or Strings. 
+**CHANGED** | [Index](https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-index_.html) | `AbstractDocumentTargetedAction` | Document `id` is no longer encoded while creating documents. Now, you should encode the `id` before indexing the document.
+
+## >= v6.3.0
+ * First Jest version available for ES6.
 
 Status | ES API | Jest API | Notes
 --- | --- | --- | ---
@@ -8,8 +16,6 @@ Status | ES API | Jest API | Notes
 **REMOVED** | [Field Stats](https://www.elastic.co/guide/en/elasticsearch/reference/5.6/search-field-stats.html) | `Field Stats`  | [Field Stats](https://www.elastic.co/guide/en/elasticsearch/reference/5.6/search-field-stats.html) is deprecated and removed, use [Field Capabilities](https://www.elastic.co/guide/en/elasticsearch/reference/6.3/search-field-caps.html) instead.
 **CHANGED** | [Analyze](https://www.elastic.co/guide/en/elasticsearch/reference/6.3/indices-analyze.html) | `Analyze` | Requests to `_analyze` does not take `analyzer` type as a parameter anymore, pass the `analyzer` type in request body instead. Analyzers must have a `text` field now. Analyzers now accept multiple filters.
 **CHANGED** | [Scripting](https://www.elastic.co/guide/en/elasticsearch/reference/6.3/modules-scripting.html) | `AbstractStoredScript` | Requests to `_scripts` does not take `lang` as the parameter anymore, specify the `lang` in the body instead. 
-**CHANGED** | [Create Index](https://www.elastic.co/guide/en/elasticsearch/reference/current/indices-create-index.html) | `CreateIndex` | Now there exist separate methods for setting `aliases`, `mappings` and `settings`. Adding a `payload` ignores all other fields. These fields can be added as Map Objects or Strings. 
-**CHANGED** | [Index](https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-index_.html) | `AbstractDocumentTargetedAction` | Document `id` is no longer encoded while creating documents. Now, you should encode the `id` before indexing the document.
 
 * :satellite: Dependency version upgrades:
  
@@ -21,6 +27,13 @@ Status | ES API | Jest API | Notes
 
 * :sparkles: Improvements:
 * Default scripting language is set to `PAINLESS` in order to reflect the ES6 default scripting language.
+
+## >= v5.3.4
+
+Status | ES API | Jest API | Notes
+--- | --- | --- | ---
+**CHANGED** | [Create Index](https://www.elastic.co/guide/en/elasticsearch/reference/5.3/indices-create-index.html) | `CreateIndex` | Now there exist separate methods for setting `aliases`, `mappings` and `settings`. Adding a `payload` ignores all other fields. These fields can be added as Map Objects or Strings. 
+**CHANGED** | [Index](https://www.elastic.co/guide/en/elasticsearch/reference/5.3/docs-index_.html) | `AbstractDocumentTargetedAction` | Document `id` is no longer encoded while creating documents. Now, you should encode the `id` before indexing the document.
 
 ## >= v2.0.1
  * Please see the git log
